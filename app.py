@@ -192,7 +192,7 @@ st.markdown("""
     
     /* Input Section Styles */
     .stNumberInput > div > div > input,
-    .stSelectbox > div > div {
+    .stSelectbox > div > div > input {
         border: 2px solid rgba(195, 20, 50, 0.2);
         border-radius: 10px;
         padding: 0.75rem;
@@ -1024,117 +1024,6 @@ with tab3:
     
     st.markdown("</div>", unsafe_allow_html=True)
 
-with tab4:
-    st.markdown("<div class='medical-card'>", unsafe_allow_html=True)
-    st.markdown("<h2 class='section-title'>Contact & Support</h2>", unsafe_allow_html=True)
-    
-    col1, col2 = st.columns(2)
-    
-    with col1:
-        st.markdown("""
-            <div class='info-box'>
-                <h4>📧 General Inquiries</h4>
-                <p style='line-height: 1.8;'>
-                    <strong>Email:</strong> info@pulsepoint.health<br>
-                    <strong>Phone:</strong> +1 (555) CARDIAC<br>
-                    <strong>Hours:</strong> Monday-Friday, 9AM-6PM EST
-                </p>
-            </div>
-        """, unsafe_allow_html=True)
-        
-        st.markdown("""
-            <div class='info-box'>
-                <h4>🏥 Clinical Support</h4>
-                <p style='line-height: 1.8;'>
-                    For clinical questions or interpretation assistance:<br>
-                    <strong>Email:</strong> clinical@pulsepoint.health<br>
-                    <strong>Response Time:</strong> Within 24 hours
-                </p>
-            </div>
-        """, unsafe_allow_html=True)
-        
-        st.markdown("""
-            <div class='info-box'>
-                <h4>🔧 Technical Support</h4>
-                <p style='line-height: 1.8;'>
-                    For technical issues or platform questions:<br>
-                    <strong>Email:</strong> support@pulsepoint.health<br>
-                    <strong>Phone:</strong> +1 (555) TECH-411<br>
-                    <strong>Available:</strong> 24/7
-                </p>
-            </div>
-        """, unsafe_allow_html=True)
-    
-    with col2:
-        st.markdown("""
-            <div class='info-box'>
-                <h4>💼 Enterprise Solutions</h4>
-                <p style='line-height: 1.8;'>
-                    Interested in enterprise deployment or custom integration?<br>
-                    <strong>Email:</strong> enterprise@pulsepoint.health<br>
-                    <strong>Phone:</strong> +1 (555) ENTERPRISE
-                </p>
-            </div>
-        """, unsafe_allow_html=True)
-        
-        st.markdown("""
-            <div class='info-box'>
-                <h4>📚 Training & Education</h4>
-                <p style='line-height: 1.8;'>
-                    We offer comprehensive training programs for healthcare organizations:<br>
-                    • Platform orientation workshops<br>
-                    • Clinical interpretation seminars<br>
-                    • Best practices webinars<br>
-                    <strong>Email:</strong> training@pulsepoint.health
-                </p>
-            </div>
-        """, unsafe_allow_html=True)
-        
-        st.markdown("""
-            <div class='info-box'>
-                <h4>🌐 Follow Us</h4>
-                <p style='line-height: 2;'>
-                    Stay updated with latest developments:<br>
-                    🔵 LinkedIn: @PulsePointHealth<br>
-                    🐦 Twitter: @PulsePointAI<br>
-                    📘 Research Blog: blog.pulsepoint.health
-                </p>
-            </div>
-        """, unsafe_allow_html=True)
-    
-    st.markdown("</div>", unsafe_allow_html=True)
-    
-    # Feedback Form
-    st.markdown("<br>", unsafe_allow_html=True)
-    st.markdown("<div class='medical-card'>", unsafe_allow_html=True)
-    st.markdown("<h3 class='section-title'>We Value Your Feedback</h3>", unsafe_allow_html=True)
-    
-    st.markdown("""
-        <p style='line-height: 1.8; color: #666; margin-bottom: 1.5rem;'>
-            Your insights help us improve Pulse Point. Please share your experience, suggestions, 
-            or report any issues you've encountered.
-        </p>
-    """, unsafe_allow_html=True)
-    
-    feedback_type = st.selectbox(
-        "Feedback Category",
-        ["General Feedback", "Feature Request", "Bug Report", "Clinical Question", "Other"]
-    )
-    
-    feedback_text = st.text_area(
-        "Your Message",
-        placeholder="Please provide detailed feedback here...",
-        height=150
-    )
-    
-    if st.button("📤 Submit Feedback", use_container_width=True):
-        if feedback_text:
-            st.success("✅ Thank you for your feedback! Our team will review it shortly.")
-        else:
-            st.warning("⚠️ Please enter your feedback before submitting.")
-    
-    st.markdown("</div>", unsafe_allow_html=True)
-
 # Professional Footer
 st.markdown("""
     <div class='medical-footer'>
@@ -1142,15 +1031,10 @@ st.markdown("""
             <span class='heartbeat'>🫀</span> Pulse Point
         </h3>
         <p style='font-size: 1.1rem; margin-bottom: 1.5rem; opacity: 0.9;'>
-            Advanced Cardiovascular Risk Assessment Platform
+            Cardiovascular Risk Assessment Platform
         </p>
         <p style='font-size: 0.95rem; opacity: 0.85; line-height: 1.8;'>
-            Powered by Machine Learning | Built with Python, Scikit-learn & Streamlit<br>
-            © 2025 Pulse Point Health Technologies. All rights reserved.
-        </p>
-        <p style='font-size: 0.85rem; margin-top: 1rem; opacity: 0.7;'>
-            For healthcare professional use only • Not for diagnostic purposes<br>
-            HIPAA Compliant | SOC 2 Certified | ISO 27001 Certified
-        </p>
+            Built with Python, Scikit-learn & Streamlit<br>
+            © 2025 Pulse Point All rights reserved.
     </div>
 """, unsafe_allow_html=True)
